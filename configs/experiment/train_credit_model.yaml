@@ -1,0 +1,5 @@
+encoder: microsoft/deberta-v3-base
+lr: 2.0e-5
+epochs: 5
+batch_size: 16
+split_by: task_id

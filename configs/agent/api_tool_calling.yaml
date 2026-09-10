@@ -1,0 +1,3 @@
+backend: tool_calling_api
+model: gpt-4o-mini   # pick the cheapest model that still fails interestingly
+temperature: 0.0

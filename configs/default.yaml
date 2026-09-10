@@ -1,0 +1,6 @@
+# Global defaults; experiment configs override these.
+seed: 0
+output_dir: data
+cache_path: data/cache/llm_cache.sqlite
+budget_usd: 50.0
+concurrency: 8

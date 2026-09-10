@@ -1,0 +1,38 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "cfreplay"
+version = "0.1.0"
+description = "Counterfactual suffix replay for step-level credit assignment in LLM agents"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "pydantic>=2",
+  "pyyaml",
+  "litellm",
+  "tenacity",
+  "numpy",
+  "pandas",
+  "tqdm",
+  "typer",
+]
+
+[project.optional-dependencies]
+tau = ["tau_bench @ git+https://github.com/sierra-research/tau-bench"]
+torch = ["torch", "transformers", "accelerate"]
+analysis = ["matplotlib", "seaborn", "scipy", "jupyter"]
+dev = ["pytest", "pytest-cov", "ruff", "mypy"]
+
+[project.scripts]
+cfreplay = "cfreplay.cli:app"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/cfreplay"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100

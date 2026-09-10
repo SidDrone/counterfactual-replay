@@ -1,0 +1,3 @@
+envs: [tau_retail, tau_airline]
+agent: api_tool_calling
+trials_per_task: 5

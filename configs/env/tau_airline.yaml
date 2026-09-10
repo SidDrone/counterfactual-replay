@@ -1,0 +1,5 @@
+adapter: tau_bench
+domain: airline
+task_split: test
+user_model: gpt-4o
+user_strategy: llm

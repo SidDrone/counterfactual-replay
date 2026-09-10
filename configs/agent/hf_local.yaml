@@ -1,0 +1,5 @@
+backend: hf_local
+model: Qwen/Qwen2.5-7B-Instruct
+dtype: bfloat16
+device: cuda
+temperature: 0.0
