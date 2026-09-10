@@ -179,3 +179,9 @@ pip install -e ".[tau,analysis,dev]"      # add ,torch for hf_local / learned mo
 copy .env.example .env                    # then fill in keys
 pytest
 ```
+
+---
+
+## License
+
+[MIT](LICENSE)
